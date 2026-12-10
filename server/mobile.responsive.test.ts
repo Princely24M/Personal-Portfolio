@@ -26,7 +26,7 @@ describe("mobile responsive safeguards", () => {
     expect(homePage).toContain("https://github.com/Princely24M/Personal-Webpage");
     expect(homePage).toContain("https://princely24m.github.io/Personal-Webpage/Index.html");
     expect(homePage).toContain("name: \"Nova Gaming\"");
-    expect(homePage).toContain("https://github.com/Princely24M/Nova-Gaming/");
+    expect(homePage).toContain("https://princely24m.github.io/Nova-Gaming/");
     expect(homePage).toContain("name: \"SkillBridge\"");
     expect(homePage).toContain("https://github.com/Princely24M/SkillBridge-Fullstack");
     expect(homePage).toContain("https://skillbridge-fullstack-wcj0.onrender.com");
