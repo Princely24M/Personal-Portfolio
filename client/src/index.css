@@ -286,6 +286,7 @@
   .dark .visual-content-lines em { background: #424b57; }
   .visual-blue-orb { position: absolute; right: 16px; bottom: 7px; width: 13px; height: 13px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 0 5px rgb(56 103 255 / .14); }
   .supporting-visual--sentiment { background: #000; padding: 0; }
+  .supporting-visual--helppoint, .dark .supporting-visual--helppoint { background: #000; padding: 0; }
   .dark .supporting-visual--sentiment { background: #000; }
   .supporting-visual--skillbridge { background: #f6f7f4; padding: 0; }
   .dark .supporting-visual--skillbridge { background: #f6f7f4; }
