@@ -149,7 +149,7 @@ const supportingProjects = [
     year: "—",
     visual: "nova",
     href: "https://github.com/Princely24M/Nova-Gaming",
-    demoHref: "https://github.com/Princely24M/Nova-Gaming/",
+    demoHref: "https://princely24m.github.io/Nova-Gaming/",
   },
   {
     name: "SkillBridge",
