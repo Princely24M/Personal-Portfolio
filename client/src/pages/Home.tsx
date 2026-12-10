@@ -36,6 +36,7 @@ const assetUrls = {
   personal: imagePath("personal-webpage.png"),
   nova: imagePath("nova-gaming.png"),
   disaster: imagePath("disaster-alleviation.png"),
+  helppoint: imagePath("helppoint.png"),
   capaciti: imagePath("capaciti.jpg"),
   multichoice: imagePath("multichoice.jpg"),
   prodigy: imagePath("prodigy-infotech.jpg"),
@@ -96,6 +97,15 @@ const projects = [
 ];
 
 const supportingProjects = [
+  {
+    name: "HelpPoint",
+    description: "One place for every support request — a help desk for logging, tracking, and resolving support tickets.",
+    tags: ["Web", "Help Desk", "Full Stack"],
+    year: "2026",
+    visual: "helppoint",
+    href: "https://github.com/Princely24M/HelpPoint-v.1.1",
+    demoHref: "https://helppoint-v-1-1.onrender.com",
+  },
   {
     name: "GOVGUIDE AI",
     description: "A clearer way to navigate public information with AI.",
@@ -191,6 +201,7 @@ function ArrowLink({ children, href = "#contact" }: { children: ReactNode; href?
 function ProjectVisual({ type }: { type: string }) {
   return (
     <div className={`supporting-visual supporting-visual--${type}`} aria-hidden="true">
+      {type === "helppoint" && <img className="supporting-visual-logo" src={assetUrls.helppoint} alt="HelpPoint logo" />}
       {type === "govguide" && <img className="supporting-visual-logo" src={assetUrls.govguide} alt="GOVGUIDE AI logo" />}
       {type === "sentiment" && <img className="supporting-visual-logo" src={assetUrls.sentiment} alt="AI Sentiment Analyzer logo" />}
       {type === "axis" && <img className="supporting-visual-logo" src={assetUrls.axis} alt="AXIS Content Studio logo" />}
@@ -446,7 +457,7 @@ export default function Home() {
               ))}
             </div>
             <div className="supporting-projects" data-reveal>
-              <div className="supporting-header"><span>Supporting projects</span><span>03 / 09</span></div>
+              <div className="supporting-header"><span>Supporting projects</span><span>03 / 10</span></div>
               {supportingProjects.map((project, index) => (
                 <article className="supporting-project" key={project.name} data-cursor="view">
                   <div className="supporting-index">0{index + 4}</div>

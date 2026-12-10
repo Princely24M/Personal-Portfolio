@@ -17,6 +17,7 @@ export const imageStorageKeys = {
   "skillbridge.svg": "SkillBridgelogo_18805abf.svg",
   "personal-webpage.png": "princely-Personallogo_a505797b.png",
   "nova-gaming.png": "NOVALogo_be9935f4.png",
+  "helppoint.png": "helppoint.png",
   "disaster-alleviation.png": "DisasterReliefEmblemLogo_684c15a6.png",
   "capaciti.jpg": "CAPACITI_c638b716.jpg",
   "multichoice.jpg": "Multichoice-Support-Services_fcc4b4a1.jpg",

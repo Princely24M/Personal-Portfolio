@@ -30,7 +30,7 @@ describe("mobile responsive safeguards", () => {
     expect(homePage).toContain("name: \"SkillBridge\"");
     expect(homePage).toContain("https://github.com/Princely24M/SkillBridge");
     expect(homePage).toContain("https://princely24m.github.io/SkillBridge/");
-    expect(homePage).toContain("03 / 09");
+    expect(homePage).toContain("03 / 10");
   });
 
   it("gives supporting projects breathing room on desktop and mobile", () => {

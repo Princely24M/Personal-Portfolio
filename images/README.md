@@ -23,6 +23,7 @@ The local binary files are included in [`assets/`](./assets/) so they appear in 
 | `/images/skillbridge.svg` | SkillBridge project cover |
 | `/images/personal-webpage.png` | Personal Webpage project cover |
 | `/images/nova-gaming.png` | Nova Gaming project cover |
+| `/images/helppoint.png` | HelpPoint project |
 | `/images/disaster-alleviation.png` | Disaster Alleviation App project |
 | `/images/capaciti.jpg` | CAPACITI experience |
 | `/images/multichoice.jpg` | Multichoice experience |
