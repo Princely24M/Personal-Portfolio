@@ -29,7 +29,7 @@ describe("mobile responsive safeguards", () => {
     expect(homePage).toContain("https://github.com/Princely24M/Nova-Gaming/");
     expect(homePage).toContain("name: \"SkillBridge\"");
     expect(homePage).toContain("https://github.com/Princely24M/SkillBridge");
-    expect(homePage).toContain("https://princely24m.github.io/SkillBridge/");
+    expect(homePage).toContain("https://skillbridge-fullstack-wcj0.onrender.com");
     expect(homePage).toContain("03 / 10");
   });
 

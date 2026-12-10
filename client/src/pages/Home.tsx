@@ -158,7 +158,7 @@ const supportingProjects = [
     year: "—",
     visual: "skillbridge",
     href: "https://github.com/Princely24M/SkillBridge",
-    demoHref: "https://princely24m.github.io/SkillBridge/",
+    demoHref: "https://skillbridge-fullstack-wcj0.onrender.com",
   },
 ];
 
